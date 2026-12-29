@@ -12,17 +12,17 @@
   --bg-card: #fdfbf7;
   --bg-raised: #efe9df;
   --bg-raised-hover: #e7dfd2;
-  --border-hairline: rgba(31, 27, 22, 0.1);
-  --border-strong: rgba(31, 27, 22, 0.18);
+  --border-hairline: rgba(112, 69, 47, 0.12);
+  --border-strong: rgba(112, 69, 47, 0.24);
   --text-primary: #1f1b16;
-  --text-secondary: #5e554a;
-  --text-muted: #7b7266;
+  --text-secondary: #70452f;
+  --text-muted: #8a6a58;
 
-  /* Forest-teal brand accent */
-  --accent: #185b49;
-  --accent-hover: #124738;
-  --accent-tint: rgba(24, 91, 73, 0.08);
-  --accent-border: rgba(24, 91, 73, 0.24);
+  /* Sage / Olive brand accent + Mocha secondary */
+  --accent: #526b50;
+  --accent-hover: #3f543e;
+  --accent-tint: rgba(82, 107, 80, 0.1);
+  --accent-border: rgba(82, 107, 80, 0.26);
 
   /* Semantic tokens (light) */
   --danger: #dc2626;
@@ -41,11 +41,11 @@
   --call-text: #ededed;
   --call-secondary: #a1a1a6;
   --call-muted: #85858b;
-  --call-accent: #1f6f59;
-  --call-accent-hover: #27856b;
-  --call-accent-text: #4cc38a;
-  --call-accent-tint: rgba(76, 195, 138, 0.12);
-  --call-accent-border: rgba(76, 195, 138, 0.24);
+  --call-accent: #526b50;
+  --call-accent-hover: #627f60;
+  --call-accent-text: #95bf91;
+  --call-accent-tint: rgba(149, 191, 145, 0.12);
+  --call-accent-border: rgba(149, 191, 145, 0.26);
   --call-danger-fill: #c53036;
   --call-danger-fill-hover: #dc3a41;
   --call-danger-bg: rgba(229, 72, 77, 0.14);

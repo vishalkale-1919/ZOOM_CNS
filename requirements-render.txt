@@ -1,0 +1,17 @@
+# Render / Headless Linux Server Dependencies
+cryptography>=42.0.0
+argon2-cffi>=23.1.0
+PyJWT>=2.8.0
+
+# Headless OpenCV (avoids libGL.so.1 requirement on Linux containers)
+opencv-python-headless>=4.8.0
+numpy>=1.26.0
+Pillow>=10.0.0
+
+# WebSocket Gateway & HTTP Client
+websockets>=12.0
+requests>=2.31.0
+
+# Database & Utilities
+SQLAlchemy>=2.0.0
+python-dotenv>=1.0.0
